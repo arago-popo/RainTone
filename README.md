@@ -4,7 +4,7 @@
 
 ## 받기
 
-**[RainTone 1.11 받기](https://github.com/arago-popo/RainTone/raw/main/download/RainTone-1.11.zip)** (윈도우 10, 11)
+**[RainTone 1.13 받기](https://github.com/arago-popo/RainTone/raw/main/download/RainTone-1.13.zip)** (윈도우 10, 11)
 
 1. 압축 파일을 풉니다.
 2. 폴더 안의 RainTone을 두 번 누릅니다.
